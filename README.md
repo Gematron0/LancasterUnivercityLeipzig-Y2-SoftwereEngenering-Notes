@@ -6,6 +6,8 @@ simple, after downloading the git repository, run the command, inside of the sam
 ```
 make all
 ```
+if you get the error "make: .venv/bin/python: No such file or directory
+make: *** [Makefile:24: run] Error 127", delete the folder container .venv, and rerun the command
 
 note: if you are running in windows, make files dont exsist, use anaconda, or use Chocolatey or (recomended: use the dev container attached)
 
