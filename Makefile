@@ -23,7 +23,7 @@ $(VENV):
 run:
 	@echo "Launching notebook"
 	@echo "note: to close the notebook, go to terminal, press ctrl+c (or strg+c if german keyboard), press y, then enter"
-	$(PYTHON) -m jupyter notebook --notebook-dir=Notes
+	$(PYTHON) -m jupyter nbconvert --clear-output --inplace Notes/*.ipynb && $(PYTHON) -m jupyter notebook --notebook-dir=Notes
 
 shell: $(VENV)
 	@echo "Entering virtual environment (type 'exit' to leave)..."
